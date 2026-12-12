@@ -1,0 +1,157 @@
+.content {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 40px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(139, 90, 43, 0.05); /* Теплая мягкая тень */
+  border: 1px solid #f3ebe1;
+}
+
+@media (max-width: 768px) {
+  .content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+}
+
+.imageSection {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.cover {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 32px;
+  margin: 0 0 12px;
+  color: #3e2723; /* Темно-коричневый */
+  line-height: 1.3;
+}
+
+.author {
+  font-size: 18px;
+  color: #8d6e63;
+  margin: 0 0 8px;
+}
+
+.author span {
+  color: #5d4037;
+  font-weight: 600;
+}
+
+.year {
+  font-size: 14px;
+  color: #a1887f;
+  margin: 0 0 20px;
+}
+
+.subjects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.tag {
+  background: #fdfbf7;
+  color: #d97706; /* Терракотовый */
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid #f3ebe1;
+}
+
+.description {
+  margin-bottom: 30px;
+  line-height: 1.7;
+  color: #5d4037;
+  font-size: 15px;
+}
+
+.description h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: #3e2723;
+}
+
+.buyBox {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 25px;
+  border-top: 1px solid #f3ebe1;
+}
+
+.price {
+  font-size: 32px;
+  font-weight: 800;
+  color: #d97706;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.favBtn {
+  width: 54px;
+  height: 54px;
+  border: 2px solid #f3ebe1;
+  background: #fdfbf7;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #8d6e63;
+  transition: all 0.2s;
+}
+
+.favBtn:hover {
+  border-color: #d97706;
+  color: #d97706;
+  background: #fff;
+}
+
+.addBtn {
+  background: #d97706;
+  color: white;
+  border: none;
+  padding: 0 30px;
+  height: 54px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.2s, transform 0.1s;
+  box-shadow: 0 4px 12px rgba(217, 119, 6, 0.2);
+}
+
+.addBtn:hover {
+  background: #b45309;
+}
+
+.addBtn:active {
+  transform: scale(0.98);
+}

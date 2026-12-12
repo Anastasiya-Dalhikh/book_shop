@@ -1,0 +1,145 @@
+.page {
+  padding: 20px 0;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #8d6e63;
+  text-decoration: none;
+  font-weight: 500;
+  margin-bottom: 20px;
+  transition: color 0.2s;
+}
+
+.backLink:hover {
+  color: #d97706;
+}
+
+.pageTitle {
+  font-size: 32px;
+  color: #3e2723;
+  margin-bottom: 30px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 40px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.itemsList {
+  background: #fff;
+  border-radius: 16px;
+  padding: 0 25px;
+  box-shadow: 0 4px 20px rgba(139, 90, 43, 0.05);
+  border: 1px solid #f3ebe1;
+}
+
+/* Блок итогов (справа) */
+.summary {
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(139, 90, 43, 0.05);
+  border: 1px solid #f3ebe1;
+  position: sticky;
+  top: 100px; /* Прилипает при скролле */
+}
+
+.summaryTitle {
+  font-size: 20px;
+  color: #3e2723;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #f3ebe1;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  color: #5d4037;
+  font-size: 15px;
+}
+
+.free {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.summaryTotal {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid #f3ebe1;
+  font-size: 20px;
+  font-weight: 800;
+  color: #3e2723;
+}
+
+.summaryTotal span:last-child {
+  color: #d97706;
+}
+
+.checkoutBtn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 16px;
+  background: #d97706;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.checkoutBtn:hover {
+  background: #b45309;
+}
+
+/* Пустая корзина */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.empty h2 {
+  font-size: 24px;
+  color: #3e2723;
+  margin: 20px 0 10px;
+}
+
+.empty p {
+  color: #8d6e63;
+  margin-bottom: 30px;
+}
+
+.backToShop {
+  background: #d97706;
+  color: white;
+  text-decoration: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.backToShop:hover {
+  background: #b45309;
+}

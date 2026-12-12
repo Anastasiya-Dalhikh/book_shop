@@ -1,0 +1,121 @@
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(139, 90, 43, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #f3ebe1;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(139, 90, 43, 0.12);
+}
+
+.imageWrapper {
+  position: relative;
+  margin-bottom: 12px;
+  background: #fdfbf7;
+  border-radius: 8px;
+  height: 240px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cover {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.quickAdd {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #d97706;
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(217, 119, 6, 0.4);
+}
+
+.card:hover .quickAdd {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.quickAdd:hover {
+  background: #b45309;
+  transform: scale(1.1);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.titleLink {
+  text-decoration: none;
+  color: inherit;
+  min-height: 42px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #3e2723;
+  margin: 0;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.author {
+  font-size: 13px;
+  color: #8d6e63;
+  margin: 6px 0 2px; /* Уменьшили нижний отступ */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.year {
+  font-size: 12px;
+  color: #a1887f;
+  margin: 0 0 12px; /* Добавили отступ снизу, чтобы отделить от цены */
+}
+
+.priceRow {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* Цена теперь одна, прижимаем влево */
+  border-top: 1px solid #f3ebe1;
+  padding-top: 12px;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 800;
+  color: #d97706;
+}

@@ -1,0 +1,1 @@
+export default function FavoritesPage() { return <h1>Закладки</h1>; }
